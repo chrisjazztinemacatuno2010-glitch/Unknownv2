@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNKNOWN - Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>UNKNOWN</h1>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="nav-menu">
+                    <ul>
+                        <li><a href="#" class="nav-link active" data-page="dashboard">Dashboard</a></li>
+                        <li><a href="#" class="nav-link" data-page="generators">Generators</a></li>
+                        <li><a href="#" class="nav-link" data-page="tutorials">Tutorials</a></li>
+                        <li><a href="#" class="nav-link" data-page="tools">Tools</a></li>
+                        <li><a href="#" id="discord-link-mobile" class="discord-btn mobile-discord" target="_blank">
+                            <i class="fab fa-discord"></i> Join Discord
+                        </a></li>
+                    </ul>
+                </nav>
+                <a href="#" id="discord-link" class="discord-btn desktop-discord" target="_blank">
+                    <i class="fab fa-discord"></i> Join Discord
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section id="dashboard" class="page active">
+                <div class="hero">
+                    <h2>Welcome to unknown</h2>
+                    <p>Experience advanced tools and community-driven platform for the next generation.</p>
+                    <a href="#" class="cta-btn" data-page="generators">Explore Generators</a>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-card">
+                        <i class="fas fa-users"></i>
+                        <h3>50K+</h3>
+                        <p>Active Users</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>95%</h3>
+                        <p>Success Rate</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-cogs"></i>
+                        <h3>100+</h3>
+                        <p>Methods</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-tools"></i>
+                        <h3>25+</h3>
+                        <p>Tools</p>
+                    </div>
+                </div>
+
+                <div class="features">
+                    <h2 class="section-title">Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-bolt"></i>
+                            <h3>Advanced Generators</h3>
+                            <p>Powerful generation tools for various platforms with real-time validation.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h3>Step-by-Step Tutorials</h3>
+                            <p>Comprehensive guides and educational content to help you master the platform.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-link"></i>
+                            <h3>Link Management</h3>
+                            <p>Advanced URL manipulation and management tools.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="generators" class="page">
+                <div class="page-header">
+                    <h2 class="section-title">Generators</h2>
+                    <p>Advanced generation tools for various platforms and services</p>
+                </div>
+
+                <div class="generator-grid" id="generators-container">
+                </div>
+
+                <div class="info-section">
+                    <h3>Generator Information</h3>
+                    <ul>
+                        <li>Multiple generator categories available</li>
+                        <li>Advanced link generation algorithms</li>
+                        <li>Multiple platform support</li>
+                        <li>Real-time link validation</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="tutorials" class="page">
+                <div class="page-header">
+                    <h2 class="section-title">Tutorials</h2>
+                    <p>Step-by-step guides and educational content</p>
+                </div>
+
+                <div class="tutorials-grid" id="tutorials-container">
+                </div>
+            </section>
+
+            <section id="tools" class="page">
+                <div class="page-header">
+                    <h2 class="section-title">Tools</h2>
+                    <p>Advanced link management and URL manipulation</p>
+                </div>
+
+                <div class="tools-grid" id="tools-container">
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span>unknown</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#" data-page="dashboard">Dashboard</a>
+                    <a href="#" data-page="generators">Generators</a>
+                    <a href="#" data-page="tutorials">Tutorials</a>
+                    <a href="#" data-page="tools">Tools</a>
+                    <a href="#" id="footer-discord-link" target="_blank">Discord</a>
+                </div>
+                <div class="copyright">
+                    © 2025 UNKNOWN. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

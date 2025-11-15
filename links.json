@@ -1,0 +1,39 @@
+{
+  "discord": "https://discord.gg/MSfHGkA7AW",
+  "generators": [
+    {
+      "name": "INJURIES GENERATOR",
+      "description": "Specialized generator for injury-related platforms with advanced algorithms.",
+      "url": "https://www.logged.tg/auth/unknownhitsv2"
+    },
+    {
+      "name": "IMMORTAL GENERATOR",
+      "description": "Premium generation tool with enhanced features for advanced users.",
+      "url": "https://immortal.rs/?code=NjEwNDM5ODEyMDkzNDIzMzQ5MQ=="
+    }
+  ],
+  "tutorials": [
+    {
+      "name": "Webhook Creation on Mobile",
+      "description": "Learn how to create and manage webhooks directly from your mobile device with this comprehensive tutorial.",
+      "url": "https://www.youtube.com/watch?si=BWG9sOTpjAL6zYWh&v=TKHi2jAI864&feature=youtu.be"
+    },
+    {
+      "name": "Webhook Creation on Computer",
+      "description": "Master webhook creation and management on your computer with this detailed step-by-step guide.",
+      "url": "https://www.youtube.com/watch?v=VQMfM-qQxm8"
+    }
+  ],
+  "tools": [
+    {
+      "name": "Hyper Link",
+      "description": "Advanced hyperlink management tool for efficient URL manipulation and organization.",
+      "url": "https://variares-hyperlink-9jmo2y.vercel.app/"
+    },
+    {
+      "name": "Bypasser",
+      "description": "Advanced URL bypassing tool to navigate through restrictions and access content efficiently.",
+      "url": "https://rbx-tool.com/CreateBypass/Createbypassv4"
+    }
+  ]
+}
